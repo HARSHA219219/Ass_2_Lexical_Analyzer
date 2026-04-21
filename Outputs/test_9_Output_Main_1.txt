@@ -1,0 +1,316 @@
+S.No  TOKEN                LEXEME               ROW      COL      LEN     
+--------------------------------------------------------------------------
+1     KEYWORD              int                  9        1        3       
+2     IDENTIFIER           global_var           9        5        10      
+3     OPERATOR             =                    9        16       1       
+4     INTEGER_LITERAL      100                  9        18       3       
+5     PUNCTUATOR           ;                    9        21       1       
+6     KEYWORD              long                 10       1        4       
+7     IDENTIFIER           big_number           10       6        10      
+8     OPERATOR             =                    10       17       1       
+9     INTEGER_LITERAL      999999               10       19       6       
+10    PUNCTUATOR           ;                    10       25       1       
+11    KEYWORD              short                11       1        5       
+12    IDENTIFIER           small_num            11       7        9       
+13    OPERATOR             =                    11       17       1       
+14    INTEGER_LITERAL      10                   11       19       2       
+15    PUNCTUATOR           ;                    11       21       1       
+16    KEYWORD              float                12       1        5       
+17    IDENTIFIER           pi                   12       7        2       
+18    OPERATOR             =                    12       10       1       
+19    FLOAT_LITERAL        3.14                 12       12       4       
+20    PUNCTUATOR           ;                    12       16       1       
+21    KEYWORD              double               13       1        6       
+22    IDENTIFIER           scientific           13       8        10      
+23    OPERATOR             =                    13       19       1       
+24    FLOAT_LITERAL        2.5e10               13       21       6       
+25    PUNCTUATOR           ;                    13       27       1       
+26    KEYWORD              char                 14       1        4       
+27    IDENTIFIER           letter               14       6        6       
+28    OPERATOR             =                    14       13       1       
+29    CHAR_LITERAL         'A'                  14       15       3       
+30    PUNCTUATOR           ;                    14       18       1       
+31    KEYWORD              void                 15       1        4       
+32    IDENTIFIER           emptyFunction        15       6        13      
+33    PUNCTUATOR           (                    15       19       1       
+34    PUNCTUATOR           )                    15       20       1       
+35    PUNCTUATOR           ;                    15       21       1       
+36    KEYWORD              struct               17       1        6       
+37    IDENTIFIER           Student              17       8        7       
+38    PUNCTUATOR           {                    17       16       1       
+39    KEYWORD              int                  18       5        3       
+40    IDENTIFIER           id                   18       9        2       
+41    PUNCTUATOR           ;                    18       11       1       
+42    KEYWORD              char                 19       5        4       
+43    IDENTIFIER           grade                19       10       5       
+44    PUNCTUATOR           ;                    19       15       1       
+45    PUNCTUATOR           }                    20       1        1       
+46    PUNCTUATOR           ;                    20       2        1       
+47    KEYWORD              int                  22       1        3       
+48    IDENTIFIER           array                22       5        5       
+49    PUNCTUATOR           [                    22       10       1       
+50    INTEGER_LITERAL      5                    22       11       1       
+51    PUNCTUATOR           ]                    22       12       1       
+52    PUNCTUATOR           ;                    22       13       1       
+53    KEYWORD              int                  24       1        3       
+54    IDENTIFIER           main                 24       5        4       
+55    PUNCTUATOR           (                    24       9        1       
+56    PUNCTUATOR           )                    24       10       1       
+57    PUNCTUATOR           {                    24       12       1       
+58    KEYWORD              int                  27       5        3       
+59    IDENTIFIER           decimal_value        27       9        13      
+60    OPERATOR             =                    27       23       1       
+61    INTEGER_LITERAL      12345                27       25       5       
+62    PUNCTUATOR           ;                    27       30       1       
+63    KEYWORD              int                  28       5        3       
+64    IDENTIFIER           hex_value            28       9        9       
+65    OPERATOR             =                    28       19       1       
+66    INTEGER_LITERAL      0x1A3F               28       21       6       
+67    PUNCTUATOR           ;                    28       27       1       
+68    KEYWORD              float                31       5        5       
+69    IDENTIFIER           temperature          31       11       11      
+70    OPERATOR             =                    31       23       1       
+71    FLOAT_LITERAL        36.5                 31       25       4       
+72    PUNCTUATOR           ;                    31       29       1       
+73    KEYWORD              double               32       5        6       
+74    IDENTIFIER           exponential          32       12       11      
+75    OPERATOR             =                    32       24       1       
+76    FLOAT_LITERAL        1.23e-5              32       26       7       
+77    PUNCTUATOR           ;                    32       33       1       
+78    KEYWORD              char                 35       5        4       
+79    IDENTIFIER           c1                   35       10       2       
+80    OPERATOR             =                    35       13       1       
+81    CHAR_LITERAL         'Z'                  35       15       3       
+82    PUNCTUATOR           ;                    35       18       1       
+83    KEYWORD              char                 36       5        4       
+84    IDENTIFIER           c2                   36       10       2       
+85    OPERATOR             =                    36       13       1       
+86    CHAR_LITERAL         '\n'                 36       15       4       
+87    PUNCTUATOR           ;                    36       19       1       
+88    KEYWORD              char                 37       5        4       
+89    IDENTIFIER           c3                   37       10       2       
+90    OPERATOR             =                    37       13       1       
+91    CHAR_LITERAL         '\\'                 37       15       4       
+92    PUNCTUATOR           ;                    37       19       1       
+93    KEYWORD              char                 40       5        4       
+94    OPERATOR             *                    40       10       1       
+95    IDENTIFIER           message1             40       11       8       
+96    OPERATOR             =                    40       20       1       
+97    STRING_LITERAL       "Hello, World!"      40       22       15      
+98    PUNCTUATOR           ;                    40       37       1       
+99    KEYWORD              char                 41       5        4       
+100   OPERATOR             *                    41       10       1       
+101   IDENTIFIER           message2             41       11       8       
+102   OPERATOR             =                    41       20       1       
+103   STRING_LITERAL       "First part "        41       22       13      
+104   STRING_LITERAL       "Second part"        41       36       13      
+105   PUNCTUATOR           ;                    41       49       1       
+106   KEYWORD              int                  44       5        3       
+107   IDENTIFIER           a                    44       9        1       
+108   OPERATOR             =                    44       11       1       
+109   INTEGER_LITERAL      10                   44       13       2       
+110   OPERATOR             +                    44       16       1       
+111   INTEGER_LITERAL      5                    44       18       1       
+112   OPERATOR             -                    44       20       1       
+113   INTEGER_LITERAL      3                    44       22       1       
+114   OPERATOR             *                    44       24       1       
+115   INTEGER_LITERAL      2                    44       26       1       
+116   OPERATOR             /                    44       28       1       
+117   INTEGER_LITERAL      1                    44       30       1       
+118   OPERATOR             %                    44       32       1       
+119   INTEGER_LITERAL      4                    44       34       1       
+120   PUNCTUATOR           ;                    44       35       1       
+121   KEYWORD              if                   47       5        2       
+122   PUNCTUATOR           (                    47       8        1       
+123   IDENTIFIER           a                    47       9        1       
+124   OPERATOR             >                    47       11       1       
+125   INTEGER_LITERAL      5                    47       13       1       
+126   OPERATOR             &&                   47       15       2       
+127   IDENTIFIER           a                    47       18       1       
+128   OPERATOR             <                    47       20       1       
+129   INTEGER_LITERAL      100                  47       22       3       
+130   OPERATOR             ||                   47       26       2       
+131   IDENTIFIER           a                    47       29       1       
+132   OPERATOR             ==                   47       31       2       
+133   INTEGER_LITERAL      12                   47       34       2       
+134   OPERATOR             ||                   47       37       2       
+135   IDENTIFIER           a                    47       40       1       
+136   OPERATOR             !=                   47       42       2       
+137   INTEGER_LITERAL      0                    47       45       1       
+138   PUNCTUATOR           )                    47       46       1       
+139   PUNCTUATOR           {                    47       48       1       
+140   IDENTIFIER           a                    48       9        1       
+141   OPERATOR             =                    48       11       1       
+142   IDENTIFIER           a                    48       13       1       
+143   OPERATOR             +                    48       15       1       
+144   INTEGER_LITERAL      1                    48       17       1       
+145   PUNCTUATOR           ;                    48       18       1       
+146   PUNCTUATOR           }                    49       5        1       
+147   KEYWORD              if                   51       5        2       
+148   PUNCTUATOR           (                    51       8        1       
+149   IDENTIFIER           a                    51       9        1       
+150   OPERATOR             >=                   51       11       2       
+151   INTEGER_LITERAL      10                   51       14       2       
+152   OPERATOR             &&                   51       17       2       
+153   IDENTIFIER           a                    51       20       1       
+154   OPERATOR             <=                   51       22       2       
+155   INTEGER_LITERAL      50                   51       25       2       
+156   PUNCTUATOR           )                    51       27       1       
+157   PUNCTUATOR           {                    51       29       1       
+158   IDENTIFIER           a                    52       9        1       
+159   OPERATOR             =                    52       11       1       
+160   IDENTIFIER           a                    52       13       1       
+161   OPERATOR             -                    52       15       1       
+162   INTEGER_LITERAL      2                    52       17       1       
+163   PUNCTUATOR           ;                    52       18       1       
+164   PUNCTUATOR           }                    53       5        1       
+165   KEYWORD              int                  56       5        3       
+166   IDENTIFIER           bit                  56       9        3       
+167   OPERATOR             =                    56       13       1       
+168   IDENTIFIER           a                    56       15       1       
+169   OPERATOR             &                    56       17       1       
+170   INTEGER_LITERAL      5                    56       19       1       
+171   OPERATOR             |                    56       21       1       
+172   INTEGER_LITERAL      3                    56       23       1       
+173   OPERATOR             ^                    56       25       1       
+174   INTEGER_LITERAL      2                    56       27       1       
+175   PUNCTUATOR           ;                    56       28       1       
+176   IDENTIFIER           bit                  57       5        3       
+177   OPERATOR             =                    57       9        1       
+178   OPERATOR             ~                    57       11       1       
+179   IDENTIFIER           bit                  57       12       3       
+180   PUNCTUATOR           ;                    57       15       1       
+181   IDENTIFIER           bit                  60       5        3       
+182   OPERATOR             =                    60       9        1       
+183   IDENTIFIER           a                    60       11       1       
+184   PUNCTUATOR           ;                    60       12       1       
+185   IDENTIFIER           bit                  63       5        3       
+186   OPERATOR             ++                   63       8        2       
+187   PUNCTUATOR           ;                    63       10       1       
+188   IDENTIFIER           bit                  64       5        3       
+189   OPERATOR             --                   64       8        2       
+190   PUNCTUATOR           ;                    64       10       1       
+191   KEYWORD              int                  67       5        3       
+192   IDENTIFIER           compare_result       67       9        14      
+193   OPERATOR             =                    67       24       1       
+194   IDENTIFIER           a                    67       26       1       
+195   OPERATOR             <=>                  67       28       3       
+196   IDENTIFIER           bit                  67       32       3       
+197   PUNCTUATOR           ;                    67       35       1       
+198   IDENTIFIER           array                70       5        5       
+199   PUNCTUATOR           [                    70       10       1       
+200   INTEGER_LITERAL      0                    70       11       1       
+201   PUNCTUATOR           ]                    70       12       1       
+202   OPERATOR             =                    70       14       1       
+203   INTEGER_LITERAL      1                    70       16       1       
+204   PUNCTUATOR           ;                    70       17       1       
+205   IDENTIFIER           array                71       5        5       
+206   PUNCTUATOR           [                    71       10       1       
+207   INTEGER_LITERAL      1                    71       11       1       
+208   PUNCTUATOR           ]                    71       12       1       
+209   OPERATOR             =                    71       14       1       
+210   INTEGER_LITERAL      2                    71       16       1       
+211   PUNCTUATOR           ;                    71       17       1       
+212   KEYWORD              int                  74       5        3       
+213   IDENTIFIER           nested               74       9        6       
+214   OPERATOR             =                    74       16       1       
+215   PUNCTUATOR           (                    74       18       1       
+216   PUNCTUATOR           (                    74       19       1       
+217   INTEGER_LITERAL      10                   74       20       2       
+218   OPERATOR             +                    74       23       1       
+219   INTEGER_LITERAL      20                   74       25       2       
+220   PUNCTUATOR           )                    74       27       1       
+221   OPERATOR             *                    74       29       1       
+222   PUNCTUATOR           (                    74       31       1       
+223   INTEGER_LITERAL      30                   74       32       2       
+224   OPERATOR             -                    74       35       1       
+225   INTEGER_LITERAL      5                    74       37       1       
+226   PUNCTUATOR           )                    74       38       1       
+227   PUNCTUATOR           )                    74       39       1       
+228   OPERATOR             /                    74       41       1       
+229   INTEGER_LITERAL      5                    74       43       1       
+230   PUNCTUATOR           ;                    74       44       1       
+231   KEYWORD              switch               77       5        6       
+232   PUNCTUATOR           (                    77       11       1       
+233   IDENTIFIER           a                    77       12       1       
+234   PUNCTUATOR           )                    77       13       1       
+235   PUNCTUATOR           {                    77       15       1       
+236   KEYWORD              case                 78       9        4       
+237   INTEGER_LITERAL      1                    78       14       1       
+238   PUNCTUATOR           :                    78       15       1       
+239   KEYWORD              break                79       13       5       
+240   PUNCTUATOR           ;                    79       18       1       
+241   KEYWORD              case                 80       9        4       
+242   INTEGER_LITERAL      2                    80       14       1       
+243   PUNCTUATOR           :                    80       15       1       
+244   KEYWORD              continue             81       13       8       
+245   PUNCTUATOR           ;                    81       21       1       
+246   KEYWORD              default              82       9        7       
+247   PUNCTUATOR           :                    82       16       1       
+248   IDENTIFIER           a                    83       13       1       
+249   OPERATOR             =                    83       15       1       
+250   INTEGER_LITERAL      0                    83       17       1       
+251   PUNCTUATOR           ;                    83       18       1       
+252   PUNCTUATOR           }                    84       5        1       
+253   KEYWORD              int                  87       5        3       
+254   IDENTIFIER           size                 87       9        4       
+255   OPERATOR             =                    87       14       1       
+256   KEYWORD              sizeof               87       16       6       
+257   PUNCTUATOR           (                    87       22       1       
+258   KEYWORD              int                  87       23       3       
+259   PUNCTUATOR           )                    87       26       1       
+260   PUNCTUATOR           ;                    87       27       1       
+261   KEYWORD              return               89       5        6       
+262   INTEGER_LITERAL      0                    89       12       1       
+263   PUNCTUATOR           ;                    89       13       1       
+264   PUNCTUATOR           }                    90       1        1       
+265   KEYWORD              void                 93       1        4       
+266   IDENTIFIER           emptyFunction        93       6        13      
+267   PUNCTUATOR           (                    93       19       1       
+268   PUNCTUATOR           )                    93       20       1       
+269   PUNCTUATOR           {                    93       22       1       
+270   PUNCTUATOR           }                    94       1        1       
+
+=========== SYMBOL TABLE ===========
+Identifier           First Line
+------------------------------------
+global_var           9         
+big_number           10        
+small_num            11        
+pi                   12        
+scientific           13        
+letter               14        
+emptyFunction        15        
+Student              17        
+id                   18        
+grade                19        
+array                22        
+main                 24        
+decimal_value        27        
+hex_value            28        
+temperature          31        
+exponential          32        
+c1                   35        
+c2                   36        
+c3                   37        
+message1             40        
+message2             41        
+a                    44        
+bit                  56        
+compare_result       67        
+nested               74        
+size                 87        
+
+===== LEXICAL ANALYSIS SUMMARY =====
+Total Tokens              : 270
+Keywords                  : 38
+Identifiers               : 50
+Integer Literals          : 36
+Float Literals            : 4
+String Literals           : 3
+Character Literals        : 4
+Operators                 : 57
+Punctuators               : 78
+Invalid Identifiers       : 0
+Unterminated Strings      : 0
+Total Invalid Tokens      : 0

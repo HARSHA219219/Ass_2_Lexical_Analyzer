@@ -1,0 +1,64 @@
+S.No  TOKEN                LEXEME               ROW      COL      LEN     
+--------------------------------------------------------------------------
+1     KEYWORD              int                  1        1        3       
+2     IDENTIFIER           a                    1        5        1       
+3     OPERATOR             =                    1        7        1       
+4     INTEGER_LITERAL      10                   1        9        2       
+5     PUNCTUATOR           ;                    1        11       1       
+6     KEYWORD              int                  2        1        3       
+7     IDENTIFIER           b                    2        5        1       
+8     OPERATOR             =                    2        7        1       
+9     INTEGER_LITERAL      5                    2        9        1       
+10    PUNCTUATOR           ;                    2        10       1       
+11    IDENTIFIER           a                    4        1        1       
+12    OPERATOR             ++                   4        2        2       
+13    PUNCTUATOR           ;                    4        4        1       
+14    IDENTIFIER           b                    5        1        1       
+15    OPERATOR             --                   5        2        2       
+16    PUNCTUATOR           ;                    5        4        1       
+17    KEYWORD              if                   7        1        2       
+18    PUNCTUATOR           (                    7        4        1       
+19    IDENTIFIER           a                    7        5        1       
+20    OPERATOR             >=                   7        7        2       
+21    IDENTIFIER           b                    7        10       1       
+22    OPERATOR             &&                   7        12       2       
+23    IDENTIFIER           a                    7        15       1       
+24    OPERATOR             !=                   7        17       2       
+25    INTEGER_LITERAL      0                    7        20       1       
+26    PUNCTUATOR           )                    7        21       1       
+27    PUNCTUATOR           {                    7        23       1       
+28    IDENTIFIER           a                    8        5        1       
+29    OPERATOR             =                    8        7        1       
+30    IDENTIFIER           a                    8        9        1       
+31    OPERATOR             +                    8        11       1       
+32    IDENTIFIER           b                    8        13       1       
+33    PUNCTUATOR           ;                    8        14       1       
+34    PUNCTUATOR           }                    9        1        1       
+35    KEYWORD              int                  11       1        3       
+36    IDENTIFIER           result               11       5        6       
+37    OPERATOR             =                    11       12       1       
+38    IDENTIFIER           a                    11       14       1       
+39    OPERATOR             <=>                  11       16       3       
+40    IDENTIFIER           b                    11       20       1       
+41    PUNCTUATOR           ;                    11       21       1       
+
+=========== SYMBOL TABLE ===========
+Identifier           First Line
+------------------------------------
+a                    1         
+b                    2         
+result               11        
+
+===== LEXICAL ANALYSIS SUMMARY =====
+Total Tokens              : 41
+Keywords                  : 4
+Identifiers               : 13
+Integer Literals          : 3
+Float Literals            : 0
+String Literals           : 0
+Character Literals        : 0
+Operators                 : 11
+Punctuators               : 10
+Invalid Identifiers       : 0
+Unterminated Strings      : 0
+Total Invalid Tokens      : 0

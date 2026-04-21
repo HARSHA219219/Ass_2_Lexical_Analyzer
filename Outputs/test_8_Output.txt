@@ -1,0 +1,80 @@
+S.No  TOKEN                LEXEME               ROW      COL      LEN     
+--------------------------------------------------------------------------
+1     KEYWORD              int                  1        1        3       
+2     IDENTIFIER           main                 1        5        4       
+3     PUNCTUATOR           (                    1        9        1       
+4     PUNCTUATOR           )                    1        10       1       
+5     PUNCTUATOR           {                    1        12       1       
+6     KEYWORD              int                  3        5        3       
+7     IDENTIFIER           variable_name_123    3        9        17      
+8     OPERATOR             =                    3        27       1       
+9     INTEGER_LITERAL      999999               3        29       6       
+10    PUNCTUATOR           ;                    3        35       1       
+11    KEYWORD              float                4        5        5       
+12    IDENTIFIER           value                4        11       5       
+13    OPERATOR             =                    4        17       1       
+14    FLOAT_LITERAL        3.14e10              4        19       7       
+15    PUNCTUATOR           ;                    4        26       1       
+16    KEYWORD              if                   7        5        2       
+17    PUNCTUATOR           (                    7        8        1       
+18    IDENTIFIER           variable_name_123    7        9        17      
+19    OPERATOR             >=                   7        27       2       
+20    INTEGER_LITERAL      100                  7        30       3       
+21    OPERATOR             &&                   7        34       2       
+22    IDENTIFIER           value                7        37       5       
+23    OPERATOR             !=                   7        43       2       
+24    INTEGER_LITERAL      0                    7        46       1       
+25    PUNCTUATOR           )                    7        47       1       
+26    PUNCTUATOR           {                    7        49       1       
+27    IDENTIFIER           variable_name_123    8        9        17      
+28    OPERATOR             ++                   8        26       2       
+29    PUNCTUATOR           ;                    8        28       1       
+30    IDENTIFIER           value                9        9        5       
+31    OPERATOR             =                    9        15       1       
+32    IDENTIFIER           value                9        17       5       
+33    OPERATOR             /                    9        23       1       
+34    FLOAT_LITERAL        2.0                  9        25       3       
+35    PUNCTUATOR           ;                    9        28       1       
+36    PUNCTUATOR           }                    10       5        1       
+37    KEYWORD              char                 12       5        4       
+38    OPERATOR             *                    12       10       1       
+39    IDENTIFIER           msg                  12       11       3       
+40    OPERATOR             =                    12       15       1       
+41    STRING_LITERAL       "Hello "             12       17       8       
+42    STRING_LITERAL       "World"              12       26       7       
+43    PUNCTUATOR           ;                    12       33       1       
+44    KEYWORD              char                 13       5        4       
+45    OPERATOR             *                    13       10       1       
+46    IDENTIFIER           bad                  13       11       3       
+47    OPERATOR             =                    13       15       1       
+48    UNTERMINATED_STRING  "Unclosed string;
+  13       17       19      
+49    KEYWORD              int                  15       5        3       
+50    INVALID_IDENTIFIER   123invalid           15       9        10      
+51    OPERATOR             =                    15       20       1       
+52    INTEGER_LITERAL      5                    15       22       1       
+53    PUNCTUATOR           ;                    15       23       1       
+Error: Unclosed comment at line 21
+
+=========== SYMBOL TABLE ===========
+Identifier           First Line
+------------------------------------
+main                 1         
+variable_name_123    3         
+value                4         
+msg                  12        
+bad                  13        
+
+===== LEXICAL ANALYSIS SUMMARY =====
+Total Tokens              : 53
+Keywords                  : 7
+Identifiers               : 10
+Integer Literals          : 4
+Float Literals            : 2
+String Literals           : 2
+Character Literals        : 0
+Operators                 : 13
+Punctuators               : 13
+Invalid Identifiers       : 1
+Unterminated Strings      : 1
+Total Invalid Tokens      : 3

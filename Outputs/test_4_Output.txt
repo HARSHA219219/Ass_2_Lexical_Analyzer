@@ -1,0 +1,56 @@
+S.No  TOKEN                LEXEME               ROW      COL      LEN     
+--------------------------------------------------------------------------
+1     KEYWORD              int                  1        1        3       
+2     IDENTIFIER           arr                  1        5        3       
+3     PUNCTUATOR           [                    1        8        1       
+4     INTEGER_LITERAL      5                    1        9        1       
+5     PUNCTUATOR           ]                    1        10       1       
+6     PUNCTUATOR           ;                    1        11       1       
+7     KEYWORD              int                  2        1        3       
+8     IDENTIFIER           func                 2        5        4       
+9     PUNCTUATOR           (                    2        9        1       
+10    KEYWORD              int                  2        10       3       
+11    IDENTIFIER           x                    2        14       1       
+12    PUNCTUATOR           ,                    2        15       1       
+13    KEYWORD              int                  2        17       3       
+14    IDENTIFIER           y                    2        21       1       
+15    PUNCTUATOR           )                    2        22       1       
+16    PUNCTUATOR           ;                    2        23       1       
+17    KEYWORD              switch               4        1        6       
+18    PUNCTUATOR           (                    4        7        1       
+19    IDENTIFIER           a                    4        8        1       
+20    PUNCTUATOR           )                    4        9        1       
+21    PUNCTUATOR           {                    4        11       1       
+22    KEYWORD              case                 5        5        4       
+23    INTEGER_LITERAL      1                    5        10       1       
+24    PUNCTUATOR           :                    5        11       1       
+25    KEYWORD              break                6        9        5       
+26    PUNCTUATOR           ;                    6        14       1       
+27    KEYWORD              default              7        5        7       
+28    PUNCTUATOR           :                    7        12       1       
+29    KEYWORD              return               8        9        6       
+30    PUNCTUATOR           ;                    8        15       1       
+31    PUNCTUATOR           }                    9        1        1       
+
+=========== SYMBOL TABLE ===========
+Identifier           First Line
+------------------------------------
+arr                  1         
+func                 2         
+x                    2         
+y                    2         
+a                    4         
+
+===== LEXICAL ANALYSIS SUMMARY =====
+Total Tokens              : 31
+Keywords                  : 9
+Identifiers               : 5
+Integer Literals          : 2
+Float Literals            : 0
+String Literals           : 0
+Character Literals        : 0
+Operators                 : 0
+Punctuators               : 15
+Invalid Identifiers       : 0
+Unterminated Strings      : 0
+Total Invalid Tokens      : 0

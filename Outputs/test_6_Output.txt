@@ -1,0 +1,40 @@
+S.No  TOKEN                LEXEME               ROW      COL      LEN     
+--------------------------------------------------------------------------
+1     KEYWORD              char                 1        1        4       
+2     OPERATOR             *                    1        6        1       
+3     IDENTIFIER           s                    1        7        1       
+4     OPERATOR             =                    1        9        1       
+5     UNTERMINATED_STRING  "This string is not closed;
+ 1        11       29      
+6     KEYWORD              int                  5        1        3       
+7     IDENTIFIER           a                    5        5        1       
+8     OPERATOR             =                    5        7        1       
+9     INTEGER_LITERAL      10                   5        9        2       
+10    PUNCTUATOR           ;                    5        11       1       
+11    KEYWORD              int                  12       1        3       
+12    IDENTIFIER           b                    12       5        1       
+13    OPERATOR             =                    12       7        1       
+14    INTEGER_LITERAL      20                   12       9        2       
+15    PUNCTUATOR           ;                    12       11       1       
+Error: Unclosed comment at line 17
+
+=========== SYMBOL TABLE ===========
+Identifier           First Line
+------------------------------------
+s                    1         
+a                    5         
+b                    12        
+
+===== LEXICAL ANALYSIS SUMMARY =====
+Total Tokens              : 15
+Keywords                  : 3
+Identifiers               : 3
+Integer Literals          : 2
+Float Literals            : 0
+String Literals           : 0
+Character Literals        : 0
+Operators                 : 4
+Punctuators               : 2
+Invalid Identifiers       : 0
+Unterminated Strings      : 1
+Total Invalid Tokens      : 2
